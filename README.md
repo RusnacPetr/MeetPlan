@@ -3,11 +3,8 @@
 Индивидуальная работа по планированию создания приложения, вариант № 5.
 
 ## Материалы
-- [Прототип Figma](https://www.figma.com/design/JSlEx6WfHu4L2ZzA7gczJ8?node-id=4-2).
-- `diagrams/use_case.puml` и `diagrams/activity.puml` — исходники PlantUML.
-- `diagrams/use_case.svg` и `diagrams/activity.svg` — изображения UML-диаграмм.
-
-Отчёт Word и PNG-изображения необходимо добавить из подготовленного архива. Макет статический, программная реализация не входит в данный этап проекта.
-
-## Git
-Репозиторий: https://github.com/RusnacPetr/MeetPlan
+- [Прототип Figma](https://www.figma.com/design/JSlEx6WfHu4L2ZzA7gczJ8?node-id=4-2)
+- [Диаграмма Use Case](diagrams/use_case.svg) — [код PlantUML](diagrams/use_case.puml).
+- [Диаграмма Activity](diagrams/activity.svg) — [код PlantUML](diagrams/activity.puml).
+- [Скриншот прототипа](prototype/meetplan.png).
+- [Векторный макет](prototype/meetplan.svg).
